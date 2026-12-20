@@ -47,7 +47,10 @@
       var action = form.getAttribute("action");
       if (!action) {
         e.preventDefault();
-        if (msg) msg.textContent = "The newsletter launches soon. Follow @thepocket.theory in the meantime.";
+        var email = form.querySelector("input[type=email]").value;
+        var body = "Hi Pocket Theory,\n\nPlease add " + email + " to the newsletter. I agree to receive it and can unsubscribe at any time.\n";
+        window.location.href = "mailto:pockettheorypage@gmail.com?subject=" + encodeURIComponent("Newsletter sign-up") + "&body=" + encodeURIComponent(body);
+        if (msg) msg.textContent = "Your email app should open with a sign-up message. Just press send and you're in.";
       } else if (msg) {
         msg.textContent = "Thanks! Check your inbox to confirm.";
       }
