@@ -62,11 +62,12 @@ p{margin:0}
 .dark .eyebrow{color:var(--lime)}
 
 /* Episodes */
-.episodes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:20px;list-style:none;padding:0;margin:0}
+.episodes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px;list-style:none;padding:0;margin:0}
 .ep{display:flex;flex-direction:column;gap:12px}
 .ep-card{aspect-ratio:9/12;border-radius:20px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
 .ep-num{font-family:var(--display);font-weight:700;font-size:64px;line-height:1}
 .ep-topic{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.ep-link{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit}.ep-link:hover .ep-card{transform:translateY(-4px)}.ep-card{transition:transform .15s ease}.ep-more{font-size:14px;font-weight:600;color:#E6FF5C}
 .ep-title{font-weight:600;font-size:17px;line-height:1.35}
 .ep-blurb{font-size:15px;color:#BFC4CA;line-height:1.5}
 .ep:nth-child(4n+1) .ep-card{background:var(--lime)}
