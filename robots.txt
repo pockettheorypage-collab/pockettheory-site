@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pockettheorypage-collab.github.io/pockettheory-site/sitemap.xml
